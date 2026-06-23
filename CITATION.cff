@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite both the companion paper and the software release."
+type: software
+title: "amr-bagel-pipeline: AMR + bacteriocin detection pipeline for long-read rumen metagenomes"
+authors:
+  - family-names: Taiwo
+    given-names: Godstime
+    affiliation: "Department of Animal and Range Sciences, New Mexico State University, Las Cruces, New Mexico, USA"
+    email: gtaiwo@nmsu.edu
+    orcid: "https://orcid.org/0000-0003-0023-1442"
+version: 1.0.0
+date-released: "2026-06-22"
+license: MIT
+repository-code: "https://github.com/Godstime2024/amr-bagel-pipeline"
+url: "https://github.com/Godstime2024/amr-bagel-pipeline"
+keywords:
+  - antimicrobial resistance
+  - AMR
+  - bacteriocin
+  - rumen metagenomics
+  - Nanopore
+  - AMRFinderPlus
+  - ABRicate
+  - BAGEL4
+  - Saccharomyces cerevisiae fermentation product
+  - SCFP
+  - cattle

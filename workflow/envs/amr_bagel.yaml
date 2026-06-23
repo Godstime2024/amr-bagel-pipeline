@@ -1,0 +1,14 @@
+name: amr_bagel
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - biopython
+  - pandas
+  - matplotlib
+  - seaborn
+  - requests
+  - abricate
+  - ncbi-amrfinderplus

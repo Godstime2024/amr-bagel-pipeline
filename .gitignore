@@ -1,0 +1,70 @@
+# =============================================================================
+# .gitignore for amr-bagel-pipeline
+# =============================================================================
+
+# Pipeline outputs
+amr_bagel_results/
+results/
+logs/
+
+# Large input data (not appropriate for git/zenodo source archive)
+data/
+*.csv.gz
+*.tsv.gz
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.fasta
+*.fa
+*.faa
+*.fna
+
+# But allow the example/template metadata CSV
+!metadata/metadata_13_example.csv
+
+# Python / conda
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+.conda/
+
+# SLURM logs
+slurm-*.out
+*.log
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Manuscript drafts
+*.docx
+*.pdf
+
+# Backup
+*.bak
+*.tmp
+*.orig
+
+# Allow specific files we DO want to keep
+!.gitignore
+!LICENSE
+!README.md
+!CITATION.cff
+!workflow/envs/*.yaml
+!amr_bagel_pipeline.py
+!amr_bagel_slurm.sh
